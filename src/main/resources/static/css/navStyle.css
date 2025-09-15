@@ -1,0 +1,56 @@
+
+
+.here {
+    background-color: #ddd;
+}
+
+nav {
+    background-color: #527ab5;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: row;
+    border-bottom: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav > p {
+    border-right: 1px solid #ddd;
+    border-left: 1px solid #ddd;
+    padding: 10px 10px;
+    margin: 0;
+    width: 20vw;
+    text-align: center;
+    transition: 1s all;
+    color: white;
+}
+
+nav > p:hover {
+    background-color: #ddd;
+    border-left: 1px solid grey;
+    border-right: 1px solid grey;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100vw;
+    text-align: center;
+    background-color: #527ab5;
+    box-shadow: 2px 0 5px rgba(0,0,0,1);
+    color: white;
+}
+
+footer a {
+    color: cyan;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}

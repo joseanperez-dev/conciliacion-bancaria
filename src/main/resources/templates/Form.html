@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8"/>
+    <link rel="stylesheet" th:href="@{/css/style.css}"/>
+    <link rel="stylesheet" th:href="@{/css/formStyle.css}"/>
+    <link rel="stylesheet" th:href="@{/css/navStyle.css}"/>
+    <title>Conciliación bancaria</title>
+</head>
+    <body>
+        <nav>
+            <p><a th:href="@{/all}">Ver todos de los archivos actuales</a></p>
+            <p><a th:href="@{/incompletes}">Ver los incompletos</a></p>
+            <p class="here"><a th:href="@{/}">Subir archivos</a></p>
+        </nav>
+        <form th:action="@{/}" method="post" enctype="multipart/form-data">
+            <p>
+                <label>CSV Seneca</label>
+                <input type="file" name="seneca"/>
+            </p>
+            <p>
+                <label>CSV Banco</label>
+                <input type="file" name="banco"/>
+            </p>
+            <button type="submit">Subir</button>
+        </form>
+        <footer>
+            <p>Hecho por <strong><a th:href="@{https://github.com/joseanperez-dev}">José Antonio Pérez de Prada</a></strong></p>
+        </footer>
+    </body>
+</html>

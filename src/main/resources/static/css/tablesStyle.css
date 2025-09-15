@@ -1,0 +1,61 @@
+.principal {
+    margin-bottom: 50px;
+    background-color: #73a2e6;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 12px;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 2vw;
+}
+
+.tableContainer {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fff;
+    padding: 10px 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    min-width: 0;
+}
+
+.tableContainer h3 {
+    margin: 0 0 10px 0;
+    text-align: center;
+    color: #333;
+}
+
+.scrollContainer {
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100vw;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 40vw;
+}
+
+td {
+    border: 1px solid #ddd;
+    padding: 10px 12px;
+    text-align: center;
+    white-space: nowrap;
+    height: 25px;
+}
+
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+tr:hover {
+    background-color: #e8f0fe;
+}

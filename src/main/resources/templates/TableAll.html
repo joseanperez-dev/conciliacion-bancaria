@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="UTF-8"/>
+        <link rel="stylesheet" th:href="@{/css/style.css}"/>
+        <link rel="stylesheet" th:href="@{/css/tablesStyle.css}"/>
+        <link rel="stylesheet" th:href="@{/css/navStyle.css}"/>
+        <title>Conciliación bancaria</title>
+    </head>
+    <body>
+        <nav>
+            <p class="here"><a th:href="@{/all}">Ver todos</a></p>
+            <p><a th:href="@{/incompletes}">Ver los incompletos</a></p>
+            <p><a th:href="@{/}">Subir archivos</a></p>
+        </nav>
+        <footer>
+            <p>Hecho por <strong><a th:href="@{https://github.com/joseanperez-dev}">José Antonio Pérez de Prada</a></strong></p>
+        </footer>
+        <div class="principal" th:each="row : ${table}">
+            <h2 th:text="${row.key}"></h2>
+            <div class="container">
+                <div class="tableContainer seneca">
+                    <h3>Seneca</h3>
+                    <div class="scrollContainer">
+                        <table>
+                            <tr th:each="rowSeneca : ${row.value.rowsSeneca}">
+                                <!--<td th:each="item : ${rowSeneca}" th:text="${item}"></td>-->
+                                <td th:text="${rowSeneca[0]}"></td>
+                                <td th:text="${rowSeneca[1]}"></td>
+                                <td th:text="${rowSeneca[2]}"></td>
+                                <td th:text="${rowSeneca[3]}"></td>
+                                <td th:text="${rowSeneca[4]}"></td>
+                                <td th:text="${rowSeneca[5]}"></td>
+                                <td th:text="${rowSeneca[4]}"></td>
+                                <td th:text="${rowSeneca[6]}"></td>
+                                <td th:text="${rowSeneca[7]}"></td>
+                                <td th:text="${rowSeneca[8]}"></td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+                <div class="tableContainer banco">
+                    <h3>Banco</h3>
+                    <div class="scrollContainer">
+                        <table>
+                            <tr th:each="rowBanco : ${row.value.rowsBanco}">
+                                <!--<td th:each="item : ${rowBanco}" th:text="${item}"></td>-->
+                                <td th:text="${rowBanco[0]}"></td>
+                                <td th:text="${rowBanco[1]}"></td>
+                                <td th:text="${rowBanco[2]}"></td>
+                                <td th:text="${rowBanco[3]}"></td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
